@@ -17,9 +17,9 @@ Movie discovery web app built with HTML, CSS and Vanilla JavaScript.
 - CSS
 - JavaScript
 - TMDb API
-
+  
 
 
 ## Live Demo
+https://dakshgulia475.github.io/cinefy/
 
-(Add GitHub Pages link)
